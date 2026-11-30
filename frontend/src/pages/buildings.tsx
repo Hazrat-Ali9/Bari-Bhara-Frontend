@@ -15,7 +15,7 @@ import { AREAS } from '@/lib/labels'
 import { useApiMutation } from '@/lib/mutations'
 import type { Building, BuildingInput } from '@/lib/types'
 import { useDebounce } from '@/lib/use-debounce'
-
+buildings
 const EMPTY: BuildingInput = { name: '', address: '', area: 'Mirpur', total_floors: 6 }
 
 export default function BuildingsPage() {
