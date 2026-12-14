@@ -19,7 +19,7 @@ import { useApiMutation } from '@/lib/mutations'
 import type { Flat, FlatInput, FlatStatus } from '@/lib/types'
 import { useDebounce } from '@/lib/use-debounce'
 import { formatTaka } from '@/lib/utils'
-
+// flats
 export default function FlatsPage() {
   const { user } = useAuth()
   const isAdmin = user?.role === 'admin'
