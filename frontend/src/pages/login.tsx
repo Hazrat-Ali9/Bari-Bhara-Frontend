@@ -6,7 +6,7 @@ import { AuthLayout } from '@/features/auth/auth-layout'
 import { useAuth } from '@/features/auth/auth-context'
 import { USE_MOCK } from '@/lib/api/client'
 import { homePathFor } from '@/lib/roles'
-
+// login
 const DEMO = [
   { label: 'Owner', email: 'rahman@baribhara.app', password: 'admin123' },
   { label: 'Caretaker', email: 'karim@baribhara.app', password: 'staff123' },
